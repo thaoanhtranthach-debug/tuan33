@@ -1,0 +1,11 @@
+﻿@model Student // Hoặc @model TenProjectCuaBan.Models.Student
+
+<h2>Kết quả đăng ký</h2>
+<div class="alert alert-success">
+    <p>Cảm ơn bạn <strong>@Model.MSSV</strong> - <strong>@Model.HoTen</strong> đã đăng ký chuyên ngành <strong>@Model.ChuyenNganh</strong></p>
+</div>
+
+<p>Số lượng SV đã đăng ký ngành giống bạn là: <span class="badge bg-info">@ViewBag.SoLuongCungNganh</span></p>
+
+<hr />
+<a asp-action="Index" class="btn btn-secondary">Quay lại trang đăng ký</a>
